@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Menubar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <p>Menubar</p>
+        <button onclick="openmenu()" class="fa-solid fa-bars"></button>
+        <div id="menubar" class="menu_list">
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+                <li>FAQ</li>
+                <button id="x" onclick="close_menu()" class="fa-solid fa-xmark"></button>
+            </ul>
+        </div>
+    </header>
+    <script>
+    let menubar=document.getElementById('menubar')
+    function openmenu(){
+        //menubar.style.left=0 
+        menubar.classList.add("open_menu")
+    }
+    function close_menu(){
+      //  menubar.style.left=('-300px')
+      menubar.classList.remove("open_menu")
+    }
+    </script>
+
+</body>
+</html>

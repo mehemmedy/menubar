@@ -1,0 +1,52 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: aqua;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    position: relative;
+    z-index: 0;
+    /* overflow: hidden; */
+}
+button{
+    background-color: transparent;
+    border: none;
+    font-size: 20px;
+}
+.menu_list{
+    position: absolute;
+    transition: 1s ease;
+    background-color: burlywood;
+    left: -300px;
+    top: 0;
+    padding: 30px;
+    width: 200px;
+    height: 600px;
+    line-height: 50px;
+    
+}
+.closemenu{
+    left: -300px;
+}
+ul{
+    list-style: none;
+}
+nav{
+    position: relative;
+}
+#x{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.open_menu{
+    left: 0;
+}
+.close_menu{
+    left: -300px;
+}
